@@ -1,0 +1,14 @@
+Printer status - Paper: 100, Ink: 100, Connection: USB
+Printed one page.
+Refilled paper tray by 10
+Refilled ink by 20
+Printed one page.
+Printed one page.
+Printed one page.
+Printed one page.
+Printed one page.
+Connection changed to WiFi
+Checked ink level: 114
+Checked paper level: 104
+Printer status - Paper: 104, Ink: 114, Connection: WiFi
+Printer shut down.
