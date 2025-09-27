@@ -1,16 +1,16 @@
-package temp.KI305.Parfeniuk.Lab2;
+package KI305.Parfeniuk.Lab3;
 
 import java.io.FileWriter;
 import java.io.IOException;
 
 /**
- * Class Printer represents a printer device with basic functionality.
+ * Abstract class Printer represents a printer device with basic functionality.
  * It logs all actions into a file for monitoring.
  */
-public class Printer {
-    private PaperTray paperTray;
-    private Ink ink;
-    private Connection connection;
+public abstract class Printer {
+    protected PaperTray paperTray;
+    protected Ink ink;
+    protected Connection connection;
 
     private FileWriter logWriter;
 
@@ -42,18 +42,15 @@ public class Printer {
         }
     }
 
-    // -------- Methods (10+) ---------
+    // -------- Abstract method ---------
 
-    /** Prints a single page */
-    public void printPage() {
-        if (paperTray.hasPaper() && ink.hasInk()) {
-            paperTray.usePaper();
-            ink.useInk();
-            log("Printed one page.");
-        } else {
-            log("Failed to print: no paper or ink.");
-        }
-    }
+    /**
+     * Abstract method that subclasses must implement.
+     * Prints a single page.
+     */
+    public abstract void printPage();
+
+    // -------- Common methods ---------
 
     /** Prints multiple pages */
     public void printPages(int count) {
@@ -94,7 +91,9 @@ public class Printer {
 
     /** Prints current status */
     public void printStatus() {
-        String status = "Printer status - Paper: " + paperTray.getCount() + ", Ink: " + ink.getLevel() + ", Connection: " + connection.getType();
+        String status = "Printer status - Paper: " + paperTray.getCount() +
+                ", Ink: " + ink.getLevel() +
+                ", Connection: " + connection.getType();
         log(status);
         System.out.println(status);
     }
@@ -106,7 +105,7 @@ public class Printer {
     }
 
     /** Writes log to file */
-    private void log(String message) {
+    protected void log(String message) {
         try {
             logWriter.write(message + "\n");
             logWriter.flush();
@@ -129,7 +128,7 @@ public class Printer {
     // ---------- Inner classes ----------
 
     /** Represents paper tray */
-    static class PaperTray {
+    public static class PaperTray {
         private int count;
         public PaperTray(int count) { this.count = count; }
         public void usePaper() { if (count > 0) count--; }
@@ -139,7 +138,7 @@ public class Printer {
     }
 
     /** Represents ink container */
-    static class Ink {
+    public static class Ink {
         private int level;
         public Ink(int level) { this.level = level; }
         public void useInk() { if (level > 0) level--; }
@@ -149,12 +148,10 @@ public class Printer {
     }
 
     /** Represents connection type */
-    static class Connection {
+    public static class Connection {
         private String type;
         public Connection(String type) { this.type = type; }
         public String getType() { return type; }
         public void setType(String type) { this.type = type; }
     }
 }
-
-

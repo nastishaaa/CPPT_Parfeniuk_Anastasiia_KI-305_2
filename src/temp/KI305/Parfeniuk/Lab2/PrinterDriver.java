@@ -1,17 +1,21 @@
 package temp.KI305.Parfeniuk.Lab2;
 
+import temp.KI305.Parfeniuk.Lab3.MultifunctionalDevice;
+
 public class PrinterDriver {
     public static void main(String[] args) {
-        Printer printer = new Printer();
-        printer.printStatus();
-        printer.printPage();
-        printer.refillPaper(10);
-        printer.refillInk(20);
-        printer.printPages(5);
-        printer.changeConnection("WiFi");
-        printer.checkInkLevel();
-        printer.checkPaperLevel();
-        printer.printStatus();
-        printer.shutdown();
+        MultifunctionalDevice mfd = new MultifunctionalDevice();
+
+        mfd.printStatus();
+        mfd.printPage();
+        mfd.refillPaper(10);
+        mfd.refillInk(20);
+        mfd.printPages(5);
+        mfd.changeConnection("WiFi");
+        mfd.checkInkLevel();
+        mfd.checkPaperLevel();
+        mfd.printStatus();
+        mfd.scanDocument("TestDoc.pdf");
+        mfd.shutdown();
     }
 }
