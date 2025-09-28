@@ -27,3 +27,48 @@ Checked paper level: 104
 Printer status - Paper: 104, Ink: 114, Connection: WiFi
 MFD scanned document: TestDoc.pdf
 Printer shut down.
+Printer status - Paper: 100, Ink: 100, Connection: USB
+MFD printed one page.
+Refilled paper tray by 10
+Refilled ink by 20
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+Connection changed to WiFi
+Checked ink level: 114
+Checked paper level: 104
+Printer status - Paper: 104, Ink: 114, Connection: WiFi
+MFD scanned document: TestDoc.pdf
+Printer shut down.
+Printer status - Paper: 100, Ink: 100, Connection: USB
+MFD printed one page.
+Refilled paper tray by 10
+Refilled ink by 20
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+Connection changed to WiFi
+Checked ink level: 114
+Checked paper level: 104
+Printer status - Paper: 104, Ink: 114, Connection: WiFi
+MFD scanned document: TestDoc.pdf
+Printer shut down.
+Printer status - Paper: 100, Ink: 100, Connection: USB
+MFD printed one page.
+Refilled paper tray by 10
+Refilled ink by 20
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+MFD printed one page.
+Connection changed to WiFi
+Checked ink level: 114
+Checked paper level: 104
+Printer status - Paper: 104, Ink: 114, Connection: WiFi
+MFD scanned document: TestDoc.pdf
+Printer shut down.

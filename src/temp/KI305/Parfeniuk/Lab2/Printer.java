@@ -1,4 +1,4 @@
-package KI305.Parfeniuk.Lab3;
+package temp.KI305.Parfeniuk.Lab2;
 
 import java.io.FileWriter;
 import java.io.IOException;
