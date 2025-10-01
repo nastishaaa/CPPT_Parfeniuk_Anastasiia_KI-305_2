@@ -4,6 +4,7 @@ package temp.KI305.Parfeniuk.Lab3;
  * Class MultifunctionalDevice extends Printer.
  * Implements printPage() and adds extra features.
  */
+
 public class MultifunctionalDevice extends temp.KI305.Parfeniuk.Lab2.Printer implements Scannable {
     @Override
     public void printPage() {
