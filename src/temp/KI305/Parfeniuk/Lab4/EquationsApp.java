@@ -36,6 +36,10 @@ public class EquationsApp {
                     // This block always executes
                     fout.flush();
                     fout.close();
+
+                    if (in != null) {
+                        in.close(); // Close Scanner
+                    }
                 }
             } catch (CalcException ex) {
                 // Handles calculation-related errors
