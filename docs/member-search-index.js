@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"temp.KI305.Parfeniuk.Lab3","c":"MultifunctionalDevice","l":"MultifunctionalDevice()","u":"%3Cinit%3E()"},{"p":"temp.KI305.Parfeniuk.Lab3","c":"MultifunctionalDevice","l":"printPage()"},{"p":"temp.KI305.Parfeniuk.Lab3","c":"MultifunctionalDevice","l":"scanDocument(String)","u":"scanDocument(java.lang.String)"}];updateSearchResults();

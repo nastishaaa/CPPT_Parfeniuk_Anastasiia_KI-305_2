@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"temp.KI305.Parfeniuk.Lab3","l":"MultifunctionalDevice"}];updateSearchResults();
