@@ -1,1 +1,1 @@
-typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"temp.KI305.Parfeniuk.Lab4","l":"EquationsApp"}];updateSearchResults();
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"temp.KI305.Parfeniuk.Lab6","l":"Safe"}];updateSearchResults();
